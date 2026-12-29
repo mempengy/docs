@@ -1,0 +1,124 @@
+.hero {
+  padding: 5.5rem 0 3.5rem;
+  border-bottom: 1px solid var(--mw-border);
+  background: radial-gradient(
+      ellipse 60% 55% at 50% 0%,
+      oklch(0.6 0.165 44 / 0.08),
+      transparent 75%
+    ),
+    var(--mw-background);
+}
+
+[data-theme='dark'] .hero {
+  background: radial-gradient(
+      ellipse 60% 55% at 50% 0%,
+      oklch(0.74 0.155 52 / 0.12),
+      transparent 75%
+    ),
+    var(--mw-background);
+}
+
+.heroInner {
+  max-width: 42rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.heroMark {
+  color: var(--mw-foreground);
+  margin-bottom: 1.25rem;
+}
+
+.heroTitle {
+  font-family: var(--mw-font-brand);
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  margin-bottom: 1rem;
+  color: var(--mw-foreground);
+}
+
+.heroSubtitle {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: var(--mw-muted-foreground);
+  margin: 0 auto 2rem;
+  max-width: 34rem;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.main {
+  padding: 3.5rem 0 5rem;
+  background-color: var(--mw-background);
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.docCard {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  background-color: var(--mw-card);
+  border: 1px solid var(--mw-border);
+  border-radius: var(--mw-radius);
+  box-shadow: var(--mw-shadow-card);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 160ms var(--mw-ease), box-shadow 160ms var(--mw-ease),
+    transform 160ms var(--mw-ease);
+}
+
+.docCard:hover {
+  border-color: var(--mw-primary);
+  box-shadow: var(--mw-shadow-elevated);
+  transform: translateY(-2px);
+  color: inherit;
+  text-decoration: none;
+}
+
+.cardEyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--mw-primary);
+  margin-bottom: 0.6rem;
+}
+
+.cardTitle {
+  font-family: var(--mw-font-brand);
+  font-size: 1.35rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  margin-bottom: 0.5rem;
+  color: var(--mw-foreground);
+}
+
+.cardDescription {
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--mw-muted-foreground);
+  margin-bottom: 0;
+}
+
+@media screen and (max-width: 996px) {
+  .hero {
+    padding: 4rem 0 2.75rem;
+  }
+
+  .cardGrid {
+    grid-template-columns: 1fr;
+  }
+}

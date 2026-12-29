@@ -1,0 +1,220 @@
+/**
+ * Mempengy Docs theme — matched to Mempengy Work (`pengy-default`) tokens.
+ */
+@import '@fontsource-variable/fraunces/standard.css';
+@import '@fontsource-variable/google-sans-flex';
+
+:root {
+  /* Mempengy Work palette (light) */
+  --mw-background: oklch(0.985 0.004 78);
+  --mw-card: oklch(1 0 0);
+  --mw-sidebar: oklch(0.968 0.005 78);
+  --mw-muted: oklch(0.96 0.005 78);
+  --mw-secondary: oklch(0.95 0.006 78);
+  --mw-foreground: oklch(0.22 0.01 75);
+  --mw-muted-foreground: oklch(0.5 0.012 75);
+  --mw-border: oklch(0.92 0.006 78);
+  --mw-primary: oklch(0.6 0.165 44);
+  --mw-primary-foreground: oklch(0.99 0.002 78);
+  --mw-accent: oklch(0.945 0.005 78);
+  --mw-success: oklch(0.58 0.14 152);
+  --mw-warning: oklch(0.73 0.105 75);
+  --mw-danger: oklch(0.58 0.19 25);
+
+  --mw-radius: 0.75rem;
+  --mw-shadow-card: 0 1px 2px oklch(0.2 0.01 75 / 0.04);
+  --mw-shadow-elevated: 0 6px 20px -6px oklch(0.2 0.01 75 / 0.11),
+    0 2px 4px -1px oklch(0.2 0.01 75 / 0.05);
+  --mw-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Typography */
+  --mw-font-brand: 'Fraunces Variable', 'Fraunces', Georgia, serif;
+  --mw-font-sans: 'Google Sans Flex Variable', 'Google Sans', system-ui,
+    -apple-system, sans-serif;
+  --mw-font-mono: 'SF Mono', ui-monospace, Menlo, monospace;
+
+  /* Infima mappings */
+  --ifm-color-primary: #cc5a24;
+  --ifm-color-primary-dark: #b85120;
+  --ifm-color-primary-darker: #ad4c1f;
+  --ifm-color-primary-darkest: #8f3f19;
+  --ifm-color-primary-light: #d96731;
+  --ifm-color-primary-lighter: #dc6f3b;
+  --ifm-color-primary-lightest: #e38659;
+
+  --ifm-background-color: var(--mw-background);
+  --ifm-background-surface-color: var(--mw-card);
+  --ifm-font-color-base: var(--mw-foreground);
+  --ifm-font-color-secondary: var(--mw-muted-foreground);
+  --ifm-heading-color: var(--mw-foreground);
+
+  --ifm-font-family-base: var(--mw-font-sans);
+  --ifm-heading-font-family: var(--mw-font-brand);
+  --ifm-font-family-monospace: var(--mw-font-mono);
+  --ifm-heading-font-weight: 500;
+  --ifm-code-font-size: 92%;
+
+  --ifm-navbar-background-color: oklch(0.985 0.004 78 / 0.88);
+  --ifm-navbar-shadow: none;
+  --ifm-footer-background-color: var(--mw-sidebar);
+  --ifm-footer-color: var(--mw-muted-foreground);
+  --ifm-footer-link-color: var(--mw-foreground);
+  --ifm-footer-title-color: var(--mw-foreground);
+
+  --ifm-toc-border-color: var(--mw-border);
+  --ifm-color-emphasis-200: var(--mw-border);
+  --ifm-color-emphasis-300: oklch(0.88 0.006 78);
+
+  --ifm-global-radius: var(--mw-radius);
+  --ifm-button-border-radius: 0.625rem;
+  --ifm-code-border-radius: 0.45rem;
+  --ifm-menu-color-background-active: var(--mw-accent);
+  --ifm-menu-color-background-hover: var(--mw-muted);
+
+  --docusaurus-highlighted-code-line-bg: oklch(0.6 0.165 44 / 0.09);
+}
+
+[data-theme='dark'] {
+  /* Mempengy Work palette (dark) */
+  --mw-background: oklch(0.175 0.006 60);
+  --mw-card: oklch(0.205 0.007 60);
+  --mw-sidebar: oklch(0.15 0.005 60);
+  --mw-muted: oklch(0.24 0.008 60);
+  --mw-secondary: oklch(0.265 0.008 60);
+  --mw-foreground: oklch(0.95 0.004 70);
+  --mw-muted-foreground: oklch(0.72 0.01 65);
+  --mw-border: oklch(1 0 0 / 0.09);
+  --mw-primary: oklch(0.74 0.155 52);
+  --mw-primary-foreground: oklch(0.16 0.01 50);
+  --mw-accent: oklch(0.265 0.012 60);
+  --mw-success: oklch(0.72 0.15 150);
+  --mw-warning: oklch(0.8 0.14 80);
+  --mw-danger: oklch(0.7 0.17 25);
+
+  --mw-shadow-card: 0 1px 2px oklch(0 0 0 / 0.25),
+    inset 0 1px 0 oklch(1 0 0 / 0.04);
+  --mw-shadow-elevated: 0 8px 24px -6px oklch(0 0 0 / 0.48),
+    inset 0 1px 0 oklch(1 0 0 / 0.07);
+
+  /* Infima mappings */
+  --ifm-color-primary: #ee8c44;
+  --ifm-color-primary-dark: #eb7e2c;
+  --ifm-color-primary-darker: #ea7620;
+  --ifm-color-primary-darkest: #c75f13;
+  --ifm-color-primary-light: #f19a5c;
+  --ifm-color-primary-lighter: #f2a268;
+  --ifm-color-primary-lightest: #f6b98c;
+
+  --ifm-navbar-background-color: oklch(0.175 0.006 60 / 0.88);
+  --ifm-color-emphasis-300: oklch(1 0 0 / 0.14);
+
+  --docusaurus-highlighted-code-line-bg: oklch(0.74 0.155 52 / 0.14);
+}
+
+/* Navbar */
+.navbar {
+  border-bottom: 1px solid var(--mw-border);
+  backdrop-filter: blur(12px);
+}
+
+.navbar__title {
+  font-family: var(--mw-font-brand);
+  font-weight: 600;
+  font-size: 1.125rem;
+  letter-spacing: -0.01em;
+}
+
+.navbar__logo {
+  border-radius: 0.45rem;
+  overflow: hidden;
+  border: 1px solid var(--mw-border);
+}
+
+/* Headings */
+.markdown h1,
+.markdown h2,
+.markdown h3 {
+  font-family: var(--mw-font-brand);
+  letter-spacing: -0.018em;
+}
+
+.markdown h1 {
+  font-weight: 500;
+}
+
+/* Sidebar */
+.theme-doc-sidebar-container {
+  background-color: var(--mw-sidebar);
+  border-right: 1px solid var(--mw-border) !important;
+}
+
+.menu__link {
+  border-radius: 0.5rem;
+  font-size: 0.925rem;
+  transition: background-color 140ms var(--mw-ease), color 140ms var(--mw-ease);
+}
+
+.menu__link--active:not(.menu__link--sublist) {
+  font-weight: 600;
+}
+
+/* Cards & pagination */
+.card,
+.pagination-nav__link {
+  background-color: var(--mw-card);
+  border: 1px solid var(--mw-border);
+  border-radius: var(--mw-radius);
+  box-shadow: var(--mw-shadow-card);
+  transition: border-color 160ms var(--mw-ease), box-shadow 160ms var(--mw-ease);
+}
+
+.card:hover,
+.pagination-nav__link:hover {
+  border-color: var(--ifm-color-primary);
+  box-shadow: var(--mw-shadow-elevated);
+}
+
+/* Buttons */
+.button--primary {
+  --ifm-button-background-color: var(--mw-primary);
+  --ifm-button-border-color: var(--mw-primary);
+  --ifm-button-color: var(--mw-primary-foreground);
+  font-weight: 500;
+}
+
+.button--secondary {
+  --ifm-button-background-color: var(--mw-card);
+  --ifm-button-border-color: var(--mw-border);
+  --ifm-button-color: var(--mw-foreground);
+  box-shadow: var(--mw-shadow-card);
+  font-weight: 500;
+}
+
+.button--secondary:hover {
+  background-color: var(--mw-muted);
+  border-color: var(--ifm-color-emphasis-300);
+  color: var(--mw-foreground);
+}
+
+/* Code blocks */
+.theme-code-block {
+  border: 1px solid var(--mw-border);
+  border-radius: var(--mw-radius);
+  box-shadow: var(--mw-shadow-card);
+}
+
+/* Footer */
+.footer {
+  border-top: 1px solid var(--mw-border);
+}
+
+.footer__title {
+  font-family: var(--mw-font-brand);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.footer__copyright {
+  color: var(--mw-muted-foreground);
+  font-size: 0.85rem;
+}
